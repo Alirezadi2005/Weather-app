@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router";
 import type { KeyboardEvent, ChangeEvent } from "react";
+import searchIcon from '../assets/icons/find-icon.svg';
 import './HomePage.css';
 
 export function HomePage() {
@@ -39,7 +40,7 @@ export function HomePage() {
     <>
       <div className="background">
         <video autoPlay muted loop playsInline className="background-video">
-          <source src="/videos/4K_22.mp4" type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}/videos/4K_22.mp4`} type="video/mp4" />
         </video>
       </div>
 
@@ -52,7 +53,7 @@ export function HomePage() {
 
         <div className="search-box">
           <button className="search-button search-button-js" onClick={goToDailyPage}>
-            <img className="search-icon" src="src/assets/icons/find-icon.svg" />
+            <img className="search-icon" src={searchIcon} alt="Search" />
           </button>
           <input className="search-input search-input-js" type="text" placeholder="Search City Name" value={inputText} onChange={saveInputText} onKeyDown={keydownSearch} />
         </div>

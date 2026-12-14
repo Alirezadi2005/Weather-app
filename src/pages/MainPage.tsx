@@ -65,7 +65,7 @@ export function MainPage() {
       </button>
 
       <div className="background-image-container">
-        <img className="background-image" src={result.current.is_day ? "/images/day.jpg" : "/images/night.jpg"}></img>
+        <img className="background-image" src={result.current.is_day ? `${import.meta.env.BASE_URL}/images/day.jpg` : `${import.meta.env.BASE_URL}/images/night.jpg`}></img>
       </div>
 
       <div className="main-page-container main-page-container-js">
