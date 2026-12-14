@@ -40,7 +40,7 @@ export function HomePage() {
     <>
       <div className="background">
         <video autoPlay muted loop playsInline className="background-video">
-          <source src={`${import.meta.env.BASE_URL}/videos/4K_22.mp4`} type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}videos/4K_22.mp4`} type="video/mp4" />
         </video>
       </div>
 
